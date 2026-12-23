@@ -25,7 +25,7 @@ if __name__ == "__main__":
 
     print("Student Calculator Application")
     print("Addition:", add(20, 20))
-    print("Subtraction:", subtract(30, 10))
+    print("Subtraction:", subtract(20, 10))
 
 
     print("\nExecuting Automated Tests...\n", flush=True)
