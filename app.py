@@ -8,7 +8,10 @@ def subtract(a, b):
     return a - b
 
 def multiply(a, b):
-    return a / b
+    return a * b
+
+
+
 class TestCalculator(unittest.TestCase):
 
     def test_add(self):
@@ -24,9 +27,9 @@ class TestCalculator(unittest.TestCase):
 if __name__ == "__main__":
 
     print("Student Calculator Application")
-    print("Addition:", add(40, 90))
-    print("Subtraction:", subtract(20, 10))
-
+    print("Addition:", add(20, 20))
+    print("Subtraction:", subtract(30, 10))
+    print("Multiplication:", multiply(5, 4))
 
     print("\nExecuting Automated Tests...\n", flush=True)
     unittest.main(argv=['first-arg-is-ignored'])
