@@ -1,6 +1,6 @@
 import unittest
 
-# Application code
+
 def add(a, b):
     return a + b
 
@@ -11,7 +11,7 @@ def multiply(a, b):
     return a * b
 
 
-# Automated test cases
+
 class TestCalculator(unittest.TestCase):
 
     def test_add(self):
@@ -24,7 +24,6 @@ class TestCalculator(unittest.TestCase):
         self.assertEqual(multiply(5, 4), 20)
 
 
-# Main application
 if __name__ == "__main__":
 
     print("Student Calculator Application")
